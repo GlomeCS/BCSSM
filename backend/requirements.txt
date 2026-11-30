@@ -16,7 +16,7 @@ psycopg[binary]==3.3.9
 pytest-mock==3.17.0
 Flask-Cors==6.0.5
 gunicorn==27.0.1
-redis==8.1.0
+redis==8.2.0
 pytest-cov==7.1.0
 pylint==4.1.4
 bcrypt==5.0.0
